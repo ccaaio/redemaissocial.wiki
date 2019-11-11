@@ -8,15 +8,19 @@ Construa um protótipo de telas para suportar a interação entre Ator e Sistema
 ![](https://github.com/ccaaio/redemaissocial/blob/master/Captura%20de%20Tela%202019-10-30%20às%2000.14.12.png)
 ![](https://github.com/ccaaio/redemaissocial/blob/master/Captura%20de%20Tela%202019-10-30%20às%2000.14.16.png)
 
-Elabore o modelo de classes de domínio para os dois cenários de caso de uso solicitados
-Solicita Aprovação
+
+
+- Solicita Aprovação
 ![](https://github.com/ccaaio/redemaissocial/blob/master/classe%20de%20dominio%20solicita.png)
 
-Aprova solicitação
+
+- Aprova solicitação
 ![](https://github.com/ccaaio/redemaissocial/blob/master/classe%20de%20dominio%20aprova.png)
+
 
 Diagrama de Sequencia Afiliação
 ![](https://github.com/ccaaio/redemaissocial/blob/master/Diagrama%20Solicita%20afiliacao.jpg)
+
 
 Diagrama de Sequencia Aprova Afiliação
 ![](https://github.com/ccaaio/redemaissocial/blob/master/Diagrama%20Aprova%20Afiliacao.jpg)
