@@ -17,8 +17,7 @@ Construa um protótipo de telas para suportar a interação entre Ator e Sistema
 - Aprova solicitação
 ![](https://github.com/ccaaio/redemaissocial/blob/master/classe%20de%20dominio%20aprova.png)
 
-Diagrama de classe
-![](https://github.com/ccaaio/projeto-link-jobs/blob/master/WhatsApp%20Image%202019-11-18%20at%2021.18.33.jpeg)
+
 
 Diagrama de Sequencia Afiliação
 ![](https://github.com/ccaaio/redemaissocial/blob/master/Diagrama%20Solicita%20afiliacao.jpg)
