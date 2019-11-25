@@ -22,8 +22,8 @@ Diagrama de Sequencia Afiliação
 ![](https://github.com/ccaaio/redemaissocial/blob/master/Diagrama%20Solicita%20afiliacao.jpg)
 
 
-Diagrama de Classe
-![]https://github.com/ccaaio/redemaissocial/blob/master/classeee.jpeg
-
 Diagrama de Sequencia Aprova Afiliação
 ![](https://github.com/ccaaio/redemaissocial/blob/master/Diagrama%20Aprova%20Afiliacao.jpg)
+
+Diagrama de Classe
+![]https://github.com/ccaaio/redemaissocial/blob/master/classeee.jpeg
