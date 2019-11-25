@@ -14,7 +14,7 @@ Construa um protótipo de telas para suportar a interação entre Ator e Sistema
 ![](https://github.com/ccaaio/redemaissocial/blob/master/Diagrama%20Modelo%20de%20Dominio%20Aprovacao.jpg)
 
 ### - Solicita 
-![](https://github.com/ccaaio/redemaissocial/blob/master/Diagrama%20Modelo%20de%20Dominio%20Solicitacao.jpg)
+![](https://github.com/ccaaio/redemaissocial/blob/master/classe%20corrigido.jpg)
 
 ### Diagrama de Sequencia Afiliação
 ![](https://github.com/ccaaio/redemaissocial/blob/master/Diagrama%20de%20Sequencia%20Solicita%20Afiliacao.jpg)
