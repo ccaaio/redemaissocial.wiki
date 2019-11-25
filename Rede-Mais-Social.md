@@ -10,10 +10,10 @@ Construa um protótipo de telas para suportar a interação entre Ator e Sistema
 
 
 
-### - Solicita Aprovação
+### - Aprova Solicitação
 ![](https://github.com/ccaaio/redemaissocial/blob/master/Diagrama%20Modelo%20de%20Dominio%20Aprovacao.jpg)
 
-### - Aprova solicitação
+### - Solicita 
 ![](https://github.com/ccaaio/redemaissocial/blob/master/Diagrama%20Modelo%20de%20Dominio%20Solicitacao.jpg)
 
 ### Diagrama de Sequencia Afiliação
